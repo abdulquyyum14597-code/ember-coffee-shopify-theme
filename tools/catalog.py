@@ -4,7 +4,7 @@ import csv, json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
-IMG = "https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/images/"
+IMG = "https://abdulquyyum14597-code.github.io/hearthwood-coffee/images/"
 
 COFFEES = [
     {"handle": "ethiopia-guji-hambela", "key": "ethiopia", "code": "ET 01", "title": "Ethiopia Guji Hambela", "type": "Single Origin", "roast": "Light", "process": "Washed",
