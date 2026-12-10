@@ -8,7 +8,7 @@ section[id], :target { scroll-margin-top: calc(var(--header-h) + 1rem); }
 :root {
   --serif: "Besley", "Iowan Old Style", Georgia, serif;
   --sans: "Archivo", system-ui, -apple-system, sans-serif;
-  --ember: var(--color-accent, #AD4524);
+  --ember: var(--color-accent, #A64B2B);
   --out: cubic-bezier(.2, .7, .1, 1);
   --header-h: 4.25rem;
   --mono: "Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;

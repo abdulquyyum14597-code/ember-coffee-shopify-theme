@@ -33,7 +33,7 @@
         "id": "color_accent",
         "label": "Accent (ember)",
         "info": "The roast stamp, button hover and focus ring.",
-        "default": "#AD4524"
+        "default": "#A64B2B"
       },
       {
         "type": "color",
