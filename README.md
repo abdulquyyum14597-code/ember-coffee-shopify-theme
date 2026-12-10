@@ -6,9 +6,9 @@ A custom Shopify Online Store 2.0 theme for a small-batch specialty roaster in A
 
 **Case study (74 s)** · click the frame to play
 
-[![Hearthwood Coffee case study video, 74 seconds](docs/case-study-poster.jpg)](https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/case-study.mp4)
+[![Hearthwood Coffee case study video, 74 seconds](docs/case-study-poster.jpg)](https://abdulquyyum14597-code.github.io/hearthwood-coffee/case-study.mp4)
 
-**Live site:** https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/
+**Live site:** https://abdulquyyum14597-code.github.io/hearthwood-coffee/
 
 **Live Shopify store:** https://hearthwood-coffee-demo.myshopify.com (password: euchaw) · test payments: card number 1, any future expiry, any CVC
 
@@ -94,4 +94,3 @@ The photos the render uses live in the `gh-pages` branch under `images/`. On a s
 
 The photography and the hero loop were generated in Google Flow, and the people in them are AI-generated. The labels, wordmark and monogram are original. The elevation data is SRTM (public domain) and the map data is Natural Earth (public domain). Besley, Archivo and IBM Plex Mono are SIL OFL. See [CREDITS.md](CREDITS.md).
 
-Designed and built by Abdul Qayyum.

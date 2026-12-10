@@ -17,3 +17,5 @@
 
 The people in the photos are AI-generated.
 Coffee regions and varieties are real places and cultivars. Farm and cooperative names were written for the site.
+
+
