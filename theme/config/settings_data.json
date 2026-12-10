@@ -8,7 +8,7 @@
       "color_accent": "#A64B2B",
       "color_sage": "#56653F",
       "page_width": 1440,
-      "button_radius": 2,
+      "button_radius": 6,
       "logo_width": 180,
       "free_shipping_threshold": 45,
       "cart_note_label": "Gift note or grind request",
