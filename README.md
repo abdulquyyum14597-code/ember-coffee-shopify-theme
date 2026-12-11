@@ -10,7 +10,7 @@ A custom Shopify Online Store 2.0 theme for a small-batch specialty roaster in A
 
 **Live site:** https://abdulquyyum14597-code.github.io/hearthwood-coffee/
 
-**Live Shopify store:** https://hearthwood-coffee-demo.myshopify.com (password: euchaw) · test payments: card number 1, any future expiry, any CVC
+**Live Shopify store:** https://ember-pi569mfg.myshopify.com (password: giprap)
 
 ## What's inside
 

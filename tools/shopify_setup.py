@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Set up the hearthwood-coffee-demo dev store from products.csv via `shopify store execute`.
+"""Set up the Ember dev store from products.csv via `shopify store execute`.
 
 Re-runnable: what exists is skipped (files, definitions, collections, pages, discounts) or updated in place
 (products by handle via productSet, menus).
@@ -10,8 +10,8 @@ steps: files defs products publish collections pages menus discounts shipping th
 import csv, json, os, subprocess, sys, tempfile
 from collections import OrderedDict
 
-STORE = "hearthwood-coffee-demo.myshopify.com"
-THEME_ID = "gid://shopify/OnlineStoreTheme/195894280468"
+STORE = "ember-pi569mfg.myshopify.com"
+THEME_ID = "gid://shopify/OnlineStoreTheme/190682366200"
 CLI = os.environ.get("SHOPIFY_CLI", "shopify")  # path to the Shopify CLI
 ENV = dict(os.environ, CI="1")
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

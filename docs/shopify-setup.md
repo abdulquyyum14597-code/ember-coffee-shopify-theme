@@ -8,7 +8,7 @@ Files: `hearthwood-theme.zip`, `products.csv`, `collections.csv`, and `preview/i
 1. Sign in at **partners.shopify.com**.
 2. **Stores → Add store → Create development store**.
    - Purpose: *Create a store to test and build*.
-   - Store name: `hearthwood-coffee-demo` (the URL becomes `hearthwood-coffee-demo.myshopify.com`).
+   - Store name: `ember-pi569mfg` (the URL becomes `ember-pi569mfg.myshopify.com`).
    - Build version: current release, with no developer preview.
 3. Open the store admin. **Settings → General**:
    - Store name: `Hearthwood Coffee Roasters`

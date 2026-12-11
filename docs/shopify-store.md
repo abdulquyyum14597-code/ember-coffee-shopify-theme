@@ -1,11 +1,11 @@
 # Push the Hearthwood theme to a real Shopify store
 
-**Live Shopify store: https://hearthwood-coffee-demo.myshopify.com (password: euchaw) · test payments: card number 1,
+**Live Shopify store: https://ember-pi569mfg.myshopify.com (password: giprap) · test payments: card number 1,
 any future expiry, any CVC.**
 
 ## Setup summary (done 2026-12-05)
 
-The theme is published on the development store `hearthwood-coffee-demo` as theme 195894280468 ("Hearthwood"), and the
+The theme is published on the development store `ember-pi569mfg` as theme 190682366200 ("Hearthwood"), and the
 store is set up the way `shopify-setup.md` describes, by `tools/shopify_setup.py` (Admin GraphQL through
 `shopify store execute`; re-runnable, it skips what exists and upserts products by handle):
 
@@ -69,7 +69,7 @@ $70.20). No card was entered and no order was placed.
 ```bash
 python3 tools/shopify_setup.py                 # every step except publishing the theme; skips what exists
 python3 tools/shopify_setup.py products        # re-sync products.csv (keeps existing media)
-shopify theme push --path theme --store hearthwood-coffee-demo.myshopify.com --theme 195894280468 --allow-live
+shopify theme push --path theme --store ember-pi569mfg.myshopify.com --theme 190682366200 --allow-live
 shopify theme check --path theme               # 0 offenses
 ```
 
