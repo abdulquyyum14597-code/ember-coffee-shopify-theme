@@ -19,6 +19,7 @@ IMG = "https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/images
 
 
 def gql(query, variables=None, mutate=False):
+    query = " ".join(query.split())  # one line: shopify.cmd on Windows drops everything after a newline
     args = [CLI, "store", "execute", "-s", STORE, "--no-input", "-j", "-q", query]
     tmp = None
     if variables is not None:
