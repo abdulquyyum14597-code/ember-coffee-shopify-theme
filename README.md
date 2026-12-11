@@ -94,3 +94,4 @@ The photos the render uses live in the `gh-pages` branch under `images/`. On a s
 
 The photography and the hero loop were generated in Google Flow, and the people in them are AI-generated. The labels, wordmark and monogram are original. The elevation data is SRTM (public domain) and the map data is Natural Earth (public domain). Besley, Archivo and IBM Plex Mono are SIL OFL. See [CREDITS.md](CREDITS.md).
 
+Designed and built by Abdul Qayyum.
