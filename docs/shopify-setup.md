@@ -53,7 +53,7 @@ If any image shows a placeholder, open the theme editor, click the section, and 
 ## 4. Import products
 
 1. **Products → Import → Add file** → `products.csv` → tick *Overwrite products with matching handles* → **Upload and preview** → **Import products**.
-2. Shopify fetches the product images from the live preview (`https://abdulquyyum14597-code.github.io/hearthwood-coffee/images/...`), so nothing needs uploading.
+2. Shopify fetches the product images from the live preview (`https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/images/...`), so nothing needs uploading.
 3. Result: 11 products, 42 variants.
    - 5 coffees × (12 oz | 2 lb) × (Whole bean | Pour-over grind | Espresso grind)
    - The Pour-Over Kit × 5 coffee choices, with a compare-at price of $78

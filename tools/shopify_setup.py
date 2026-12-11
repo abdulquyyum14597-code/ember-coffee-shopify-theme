@@ -15,7 +15,7 @@ THEME_ID = "gid://shopify/OnlineStoreTheme/190682366200"
 CLI = os.environ.get("SHOPIFY_CLI", "shopify")  # path to the Shopify CLI
 ENV = dict(os.environ, CI="1")
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-IMG = "https://abdulquyyum14597-code.github.io/hearthwood-coffee/images/"  # the GitHub Pages preview hosts every photo
+IMG = "https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/images/"  # the GitHub Pages preview hosts every photo
 
 
 def gql(query, variables=None, mutate=False):

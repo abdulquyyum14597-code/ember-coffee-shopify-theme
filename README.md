@@ -6,9 +6,9 @@ A custom Shopify Online Store 2.0 theme for a small-batch specialty roaster in A
 
 **Case study (74 s)** · click the frame to play
 
-[![Hearthwood Coffee case study video, 74 seconds](docs/case-study-poster.jpg)](https://abdulquyyum14597-code.github.io/hearthwood-coffee/case-study.mp4)
+[![Hearthwood Coffee case study video, 74 seconds](docs/case-study-poster.jpg)](https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/case-study.mp4)
 
-**Live site:** https://abdulquyyum14597-code.github.io/hearthwood-coffee/
+**Live site:** https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/
 
 **Live Shopify store:** https://ember-pi569mfg.myshopify.com (password: giprap)
 

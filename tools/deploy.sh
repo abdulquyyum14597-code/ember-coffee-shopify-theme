@@ -1,10 +1,10 @@
 #!/bin/bash
 # Hearthwood Coffee: publishes preview/ (render it first: NODE_PATH=<liquidjs>/node_modules node tools/preview.cjs).
-# Publishes to the gh-pages branch of github.com/abdulquyyum14597-code/hearthwood-coffee as a normal commit (no force-push).
+# Publishes to the gh-pages branch of github.com/abdulquyyum14597-code/ember-coffee-shopify-theme as a normal commit (no force-push).
 # GitHub Pages serves gh-pages; main holds the source and README and is never touched here.
 set -e
 # case-study.mp4 at the site root is the README's case-study video, published on its own; the exclude keeps --delete from removing it.
-REPO=abdulquyyum14597-code/hearthwood-coffee
+REPO=abdulquyyum14597-code/ember-coffee-shopify-theme
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 
 OUT="$ROOT/preview"

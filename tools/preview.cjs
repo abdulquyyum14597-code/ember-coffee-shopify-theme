@@ -218,10 +218,10 @@ async function renderPage(outFile, template, extra) {
     // Express buttons (Shop Pay, Apple Pay) are drawn by Shopify from the store's payment settings; the static preview has none.
     additional_checkout_buttons: false, content_for_additional_checkout_buttons: '',
     settings, routes: ROUTES,
-    request: { locale: { iso_code: 'en' }, page_type: tplName, origin: 'https://abdulquyyum14597-code.github.io/hearthwood-coffee' },
+    request: { locale: { iso_code: 'en' }, page_type: tplName, origin: 'https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme' },
     template: { name: tplName, suffix: template.split('.')[1] || null }, linklists, collections,
     cart: emptyCart(),
-    canonical_url: 'https://abdulquyyum14597-code.github.io/hearthwood-coffee/' + outFile, current_page: 1,
+    canonical_url: 'https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/' + outFile, current_page: 1,
     content_for_header: '<script>window.HW_PREVIEW = true;</script>',
     ...extra,
   };
@@ -233,7 +233,7 @@ async function renderPage(outFile, template, extra) {
   const tjson = JSON.parse(read('templates/' + template + '.json'));
   globals.content_for_layout = await renderGroup(tjson, globals);
   let html = await engine.parseAndRender(read('layout/theme.liquid'), globals);
-  html = html.split('https:' + P).join('https://abdulquyyum14597-code.github.io/hearthwood-coffee/'); // absolute URLs for og:image
+  html = html.split('https:' + P).join('https://abdulquyyum14597-code.github.io/ember-coffee-shopify-theme/'); // absolute URLs for og:image
   html = html.split(P).join(base);
   // the cart stand-in must run before theme.js (both deferred, so document order decides)
   html = html.replace(`<script src="${base}assets/theme.js" defer="defer"></script>`, `<script src="${base}assets/preview-cart.js" defer="defer"></script><script src="${base}assets/theme.js" defer="defer"></script>`);
