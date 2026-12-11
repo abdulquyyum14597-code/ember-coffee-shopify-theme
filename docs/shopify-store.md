@@ -1,6 +1,6 @@
 # Push the Hearthwood theme to a real Shopify store
 
-**Live Shopify store: https://ember-pi569mfg.myshopify.com (password: giprap) · test payments: card number 1,
+**Live Shopify store: https://ember-pi569mfg.myshopify.com (password: giprap)
 any future expiry, any CVC.**
 
 ## Setup summary (done 2026-12-05)
